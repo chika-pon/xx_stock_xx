@@ -491,9 +491,11 @@ select {
 }
 
 .scroll_img {
-  width: 40%;
+  width: 30%;
   height: auto;
   aspect-ratio: 1/1;
+  -o-object-fit: cover;
+     object-fit: cover;
   -webkit-box-flex: 0;
       -ms-flex: none;
           flex: none;

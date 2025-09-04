@@ -123,10 +123,11 @@
 }
 
 .scroll_img {
-  width: 40%;
+  width: 30%;
   height: auto;
   aspect-ratio: 1 / 1;
-  flex: none;
+  object-fit: cover;
+  flex: none; //要素のサイズは固定されて伸縮しない
   overflow: hidden;
   border-radius: 50%;
 }
